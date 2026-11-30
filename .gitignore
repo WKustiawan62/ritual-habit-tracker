@@ -1,0 +1,16 @@
+node_modules/
+*.tsbuildinfo
+dist/
+dist-ssr/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.tools/
+.design/stitch/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
