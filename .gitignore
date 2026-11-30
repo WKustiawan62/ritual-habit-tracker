@@ -6,11 +6,42 @@ coverage/
 playwright-report/
 test-results/
 blob-report/
+# Local tooling and design artifacts
 .tools/
 .design/stitch/
+.cache/
+
+# Secrets and local credentials
 .env
 .env.*
 !.env.example
 *.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Personal habit-data backups
+ritual-backup-*.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor files
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
 .DS_Store
 Thumbs.db
